@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+    color: #1f2937;
+    background-color: #f4f6f9;
+}
+
+header {
+    max-width: 640px;
+    margin: 0 auto 24px;
+    text-align: center;
+}
+
+#title {
+    margin: 0 0 8px;
+    font-size: 2rem;
+    color: #111827;
+}
+
+#description {
+    margin: 0;
+    color: #4b5563;
+}
+
+main {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+#survey-form,
+form {
+    background-color: #ffffff;
+    padding: 28px 32px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+label,
+legend {
+    font-weight: 600;
+    color: #111827;
+}
+
+#name-label,
+#email-label,
+#number-label,
+label[for="name"],
+label[for="email"],
+label[for="age"],
+label[for="favorite-breed"],
+label[for="dropdown"],
+label[for="reason"] {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: #111827;
+    background-color: #f9fafb;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+#dropdown {
+    cursor: pointer;
+}
+
+fieldset {
+    margin: 20px 0;
+    padding: 16px 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background-color: #f9fafb;
+}
+
+legend {
+    padding: 0 6px;
+    font-size: 0.95rem;
+}
+
+fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+input[type="submit"],
+#submit {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px 18px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+input[type="submit"]:hover,
+#submit:hover {
+    background-color: #1d4ed8;
+}
+
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+    border-color: #dc2626;
+}
+
+@media (max-width: 520px) {
+    #survey-form,
+    form {
+        padding: 20px 18px;
+    }
+}
+

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Lovers Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="title">Dog Lovers Survey Form</h1>
+        <p id="description">We would love to hear about your experiences and preferences regarding dogs. Please fill out the form below.</p>
+    </header>
+
+    <main>
+        <form id="survey-form">
+            <p>
+            <label for="name" id="name-label">Name:</label>
+            <input type="text" id="name" name="name" required>
+            </p>
+
+            <label for="email" id="email-label">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email"required> 
+            <br><br>
+
+            <label for="age" id="number-label">Age:</label>
+            <input type="text" id="age" name="age" inputmode="numeric" pattern="[0-9]{1,3}" maxlength="3" placeholder="Enter your age" required> <br><br>
+
+    <label for="dropdown">What is your #1 favorite dog breed?</label><br>
+        <select id="dropdown" name="favorite-breed" required>
+          <option value="" disabled selected>Select a dog breed</option>
+          <option value="golden-retriever">Golden Retriever</option>
+          <option value="labrador">Labrador Retriever</option>
+          <option value="aspin">Aspin</option>
+          <option value="grey-hound">Grey Hound</option>
+        </select><br><br>
+
+    <fieldset>
+        <legend>Which other breeds do you also like? (Check all that apply)</legend>
+        <label><input type="checkbox" name="other-breeds" value="husky"> Siberian Husky</label><br>
+        <label><input type="checkbox" name="other-breeds" value="dachshund"> Dachshund</label><br>
+        <label><input type="checkbox" name="other-breeds" value="shiba-inu"> Shiba Inu</label><br>
+        <label><input type="checkbox" name="other-breeds" value="border-collie"> Border Collie</label><br>
+        <label><input type="checkbox" name="other-breeds" value="pug"> Pug</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>What size of dog do you prefer? (Choose one)</legend>
+        <label><input type="radio" name="dog-size" value="small" required> Small (e.g., Pug, Dachshund)</label><br>
+        <label><input type="radio" name="dog-size" value="medium"> Medium (e.g., Beagle, Corgi)</label><br>
+        <label><input type="radio" name="dog-size" value="large"> Large (e.g., Golden Retriever, Husky)</label>
+      </fieldset>
+
+    <p>
+        <label for="reason">Why do you like these breeds?</label><br>
+        <textarea id="reason" rows="3" cols="35" placeholder="Friendly, playful, easy to train..."></textarea>
+      </p>
+            
+      <input id="submit" type="submit" value="Submit">
+   </form>
+  </main>
+</body>
+</html>
