@@ -54,7 +54,7 @@ legend {
 label[for="name"],
 label[for="email"],
 label[for="age"],
-label[for="favorite-breed"],
+label[for="Day-of-the-week"],
 label[for="dropdown"],
 label[for="reason"] {
     display: block;
